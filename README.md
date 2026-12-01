@@ -71,3 +71,11 @@ This will start the local server and open the application in your web browser.
 Created by AI Anytime
 
 Powered by Mistral AI Agents API
+
+---
+
+## About AI Anytime
+
+This project is by [AI Anytime](https://aianytime.net). Tutorials are on [YouTube](https://www.youtube.com/@AIAnytime).
+
+Building agents for a company? See [Agentic AI Solutions](https://aianytime.net/business/agentic-ai-solutions), or read [AI guardrails best practices](https://aianytime.net/blog/ai-guardrails-best-practices).
